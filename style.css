@@ -69,3 +69,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:24px 56px;justify-content:space-bet
 footer p{margin:0}
 footer .fam{flex-basis:100%;max-width:none;color:#cfcfcf}
 @media(max-width:760px){.nye .wrap,.two,.night .grid{grid-template-columns:minmax(0,1fr)}.btn{flex:1 1 auto;justify-content:center}}
+.wa{position:fixed;right:16px;bottom:16px;z-index:5;display:flex;align-items:center;gap:10px;min-height:54px;padding:0 20px 0 16px;background:#25d366;color:#000;font-weight:700;text-decoration:none;border:2px solid #000;border-radius:30px}
+.wa:hover{text-decoration:underline}
+footer{padding-bottom:96px}
